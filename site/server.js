@@ -504,6 +504,19 @@ app.get("/sorgu", (req, res) => {
 });
 
 
+// =========================================================
+// JAYNE
+// =========================================================
+
+app.get("/jayne", (req, res) => {
+    res.sendFile(
+        path.join(__dirname, "public", "pages", "jayne.html")
+    );
+});
+
+
+
+
 
 
 // =========================================================
@@ -573,6 +586,10 @@ app.listen(
 
         console.log(
            `   http://localhost:${PORT}/sorgu`
+        );
+
+        console.log(
+           `   http://localhost:${PORT}/jayne`
         );
 
 
